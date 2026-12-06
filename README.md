@@ -42,11 +42,11 @@ Figma design system, hi-fi screens and clickable prototype: see the links in the
 Fonts: Inter and Noto Nastaliq Urdu (Google Fonts, SIL OFL). Icons and X-ray pictures are own vector drawings; no stock photos, no icon kit.
 
 ## Who built what
-| Member | Roll number | Contribution |
+| Member | Roll number |
 |---|---|---|
-| Ahmar Ishfaq | 24F-0818 | (to fill in) |
-| Nouf | 24F-0743 | (to fill in) |
-| Abeer Ashraf | 24F-0762 | (to fill in) |
+| Ahmar Ishfaq | 24F-0818 |
+| Nouf | 24F-0743 |
+| Abeer Ashraf | 24F-0762 |
 
 ## Generative AI declaration
 The code was written with Claude (Anthropic) from the group's Phase 1 to 3 documents and the Figma design, then tested in a browser. The group must be able to explain every line.
